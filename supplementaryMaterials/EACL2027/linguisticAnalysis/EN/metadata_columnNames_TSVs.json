@@ -1,0 +1,28 @@
+{
+  "mapping_all_variables": {
+    "base_tokens_total": "lexical_complexity",
+    "whitespace_separated_tokens_total": "lexical_complexity",
+    "content_tokens": "lexical_complexity",
+    "lexical_density": "lexical_complexity",
+    "lexical_concentration": "lexical_complexity",
+    "TTR": "lexical_complexity",
+    "hapax_ratio": "lexical_complexity",
+    "sents": "syntactic_complexity",
+    "main_clauses": "syntactic_complexity",
+    "dependent_clauses": "syntactic_complexity",
+    "clause_per_sentence_ratio": "syntactic_complexity",
+    "easy_numbers": "numbers",
+    "difficult_numbers": "numbers",
+    "max_n_numbers_three_consecutive_sents": "numbers",
+    "n_rhetorical_devices": "rhetorical_devices"
+  },
+  "mapping_measures": {
+    "lexical_density": "lexical_complexity",
+    "lexical_concentration": "lexical_complexity",
+    "TTR": "lexical_complexity",
+    "hapax_ratio": "lexical_complexity",
+    "clause_per_sentence_ratio": "syntactic_complexity",
+    "NCS": "numbers",
+    "n_rhetorical_devices": "rhetorical_devices"
+  }
+}
